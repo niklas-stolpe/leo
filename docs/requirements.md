@@ -15,6 +15,7 @@ Kraven skrivs så att Leo förstår dem: vad besökaren ska se, göra eller kän
 | Datum | Ändring |
 |---|---|
 | 2026-11-24 | #138: Leo fick inga mejl 22/11 kl 21:10 och framåt. Inkorgen slutade bevaka ärendet 7 dagar efter att det stängts (15/11), fast Leo mejlade vidare i samma tråd – svaren skrevs men skickades aldrig. Krav F-86 (räkna från senaste aktiviteten). |
+| 2026-12-02 | #145 (Leo via mejl): rubriken "Käppmakaren på SVT" och länk till SVT:s inslag under bilderna på Om Leo (F-87). |
 | 2026-11-24 | #145 (Leo via mejl): märket "Ny" (F-83) görs dubbelt så stort och flyttas till högra hörnet. |
 | 2026-11-24 | #145 (Leo via mejl): märket "Ny" (F-83) flyttas tillbaka till vänstra hörnet, kvar i den nya storleken. |
 | 2026-11-22 | #138: käpp 50 (PR #140, gren kappa/138-nr-50) stod still i fyra timmar – mejl-version hoppade över allt utom claude/issue-…, så granskningsfyndet rättades aldrig och ingen version blev av. CLAUDE.md säger kappa/… för käppar. Krav F-84. |
@@ -202,6 +203,7 @@ Kraven skrivs så att Leo förstår dem: vad besökaren ska se, göra eller kän
 | F-84 | En ändring från Leos mejl blir en version även när Claudes gren heter kappa/… eller site/…. | Testet: grenarna claude/issue-…, kappa/… och site/… räknas, processens egna inte. | v1 | Klar | claude | Admin (chatt) 2026-11-22 |
 | F-85 | Pushar Claude en gren för Leos mejl utan att öppna en PR, öppnar processen den även när grenen heter kappa/… eller site/…. | Testet: claude.yml letar efter alla tre slagen av grenar. | v1 | Klar | claude | Admin (chatt) 2026-11-22 |
 | F-86 | Inkorgen slutar inte skicka svar till Leo i ett ärende där det har skrivits något de senaste 7 dagarna, även om ärendet stängdes tidigare. | Testet i `scripts/inkorg-test.js`: ett ärende som stängdes för 7 dagar sedan men fick en kommentar nyss bevakas och kommentaren skickas; ett ärende som varit tyst i 7 dagar slutar bevakas. | v1 | Klar | claude | Admin (chatt) 2026-11-24 |
+| F-87 | Under bilderna på "Om Leo" står rubriken "Käppmakaren på SVT" (engelska: "The cane maker on SVT") och under den en länk till SVT:s inslag om Leo. | Rubriken och länken syns under bilderna på `/om/` och `/en/om/`; länken går till svt.se-sidan om Leo; ingen horisontell scroll vid 360 px. | v1 | Klar | claude | Leo via mejl (#145) 2026-12-02 |
 | F-72 | Tiden när Claudes gräns släpper läses ur felet. | Testet: "resets 9pm (UTC)" och andra former ger rätt tid. | v1 | Klar | claude | Admin (chatt) 2026-11-07 |
 | F-73 | När gränsen har släppt försöker processen igen själv. | Testet: en planerad tid som har passerat ger ett nytt försök, en som inte har passerat ger inget. | v1 | Klar | claude | Admin (chatt) 2026-11-07 |
 | F-74 | Beskedet om gränsen säger vilken tid det nya försöket görs. | Testet: beskedet säger klockslaget i svensk tid. | v1 | Klar | claude | Admin (chatt) 2026-11-07 |

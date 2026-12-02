@@ -51,6 +51,12 @@ const bilder = [
       </li>
     ))}
   </ul>
+  <h2 class="svt">{en ? 'The cane maker on SVT' : 'Käppmakaren på SVT'}</h2>
+  <p>
+    <a href="https://www.svt.se/nyheter/lokalt/jonkoping/leo-i-lommaryd-ar-landets-enda-kappmakare" rel="noopener">
+      {en ? "Leo in Lommaryd is the country's only cane maker (SVT, in Swedish)" : 'Leo i Lommaryd är landets enda käppmakare'}
+    </a>
+  </p>
 </Sida>
 
 <style>
@@ -66,6 +72,9 @@ const bilder = [
     .miljo {
       grid-template-columns: 1fr 1fr;
     }
+  }
+  .svt {
+    margin-top: 2.5rem;
   }
   .miljo li {
     margin: 0;
