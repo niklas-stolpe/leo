@@ -17,6 +17,8 @@ const kappar = defineCollection({
       ocksaGrupp: z.array(z.enum(['dam', 'herr', 'masurbjork', 'galleri'])).default([]),
       // Visar märket "Ny" på startsidan (F-83) och lägger käppen överst i sin grupp. Leo säger till när det ska bort.
       ny: z.boolean().default(false),
+      // Var i bilden rutan på startsidan ska hålla fast, t.ex. "center top" så att handtaget inte klipps (#145).
+      bildfokus: z.string().optional(),
       titel: z.string().optional(),
       ar: z.number().int().optional(),
       // Material per del (#41): "Handtag och skaft" – masurbjörk (Betula pendula var. carelica).
