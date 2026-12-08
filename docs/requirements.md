@@ -17,6 +17,7 @@ Kraven skrivs så att Leo förstår dem: vad besökaren ska se, göra eller kän
 | 2026-11-24 | #138: Leo fick inga mejl 22/11 kl 21:10 och framåt. Inkorgen slutade bevaka ärendet 7 dagar efter att det stängts (15/11), fast Leo mejlade vidare i samma tråd – svaren skrevs men skickades aldrig. Krav F-86 (räkna från senaste aktiviteten). |
 | 2026-12-02 | #145 (Leo via mejl): rubriken "Käppmakaren på SVT" och länk till SVT:s inslag under bilderna på Om Leo (F-87). |
 | 2026-12-08 | #145 (Leo via mejl): bilderna på nr 51 och nr 52 ligger högre i rutan på startsidan så att hela handtaget syns – en justering, inget nytt krav. |
+| 2026-12-08 | #145 (Leo via mejl): bilderna på nr 51 och nr 52 flyttas ända upp i rutan på startsidan så att handtagen syns ännu mer – en justering, inget nytt krav. |
 | 2026-12-08 | #145 (Leo via mejl): två nya käppar, nr 51 (Curly Mindi, 4 900 kr) och nr 52 (Raptors klo, 5 300 kr), överst i small/medium med märket "Ny". Märket sitter kvar på nr 50 tills Leo ber om att det tas bort; flera nya käppar ligger med den nyaste först (F-83). |
 | 2026-11-24 | #145 (Leo via mejl): märket "Ny" (F-83) görs dubbelt så stort och flyttas till högra hörnet. |
 | 2026-11-24 | #145 (Leo via mejl): märket "Ny" (F-83) flyttas tillbaka till vänstra hörnet, kvar i den nya storleken. |
