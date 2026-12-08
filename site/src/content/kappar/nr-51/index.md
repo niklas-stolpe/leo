@@ -2,6 +2,7 @@
 nummer: 51
 grupp: dam
 ny: true
+bildfokus: center 15%
 bilder:
   - ./bild.jpg
   - ./bild-2.jpg
