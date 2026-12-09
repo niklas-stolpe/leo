@@ -5,10 +5,7 @@ ny: true
 bildfokus: center top
 bilder:
   - ./bild.jpg
-  - ./bild-2.jpg
 alt: "Böjt handtag i flammigt, mönstrat orangebrunt trä med en vit och svart ring och ett lila skaft med vita knappar mot mörkblå bakgrund."
-bildtexter:
-  - "Närbild på handtaget med de mörka ådrorna i det flammiga träet, ringen och det lila skaftet."
 material:
   - del: Handtag
     namn: Amboyna
