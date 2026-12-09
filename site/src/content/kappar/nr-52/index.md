@@ -3,9 +3,13 @@ nummer: 52
 grupp: dam
 ny: true
 bildfokus: center top
+startbild: 1
 bilder:
+  - ./bild-skaft.jpg
   - ./bild.jpg
 alt: "Böjt handtag i flammigt, mönstrat orangebrunt trä med en vit och svart ring och ett lila skaft med vita knappar mot mörkblå bakgrund."
+bildtexter:
+  - "Närbild på handtaget med de mörka ådrorna i det flammiga träet, ringen och det lila skaftet."
 material:
   - del: Handtag
     namn: Amboyna

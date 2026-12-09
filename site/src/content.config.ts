@@ -19,6 +19,8 @@ const kappar = defineCollection({
       ny: z.boolean().default(false),
       // Var i bilden rutan på startsidan ska hålla fast, t.ex. "center top" så att handtaget inte klipps (#145).
       bildfokus: z.string().optional(),
+      // Vilken bild (0 = första) som visas på startsidan, om det inte är den första (#145).
+      startbild: z.number().int().min(0).default(0),
       titel: z.string().optional(),
       ar: z.number().int().optional(),
       // Material per del (#41): "Handtag och skaft" – masurbjörk (Betula pendula var. carelica).

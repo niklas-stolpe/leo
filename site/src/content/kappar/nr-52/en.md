@@ -1,5 +1,7 @@
 ---
 alt: "Curved handle in flamed, patterned orange-brown wood with a white and black ring and a purple shaft with white dots against a dark blue background."
+bildtexter:
+  - "Close-up of the handle with the dark veins in the flamed wood, the ring and the purple shaft."
 material:
   - del: Handle
     namn: Amboyna

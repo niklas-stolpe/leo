@@ -78,7 +78,7 @@ const delningsbild = await getImage({ src: leoVaggen, width: 1200, format: 'jpg'
                   <a href={`${pre}/kappar/${k.id}/`}>
                     <span class="bildruta">
                       <Image
-                        src={k.data.bilder[0]}
+                        src={k.data.bilder[k.data.startbild] ?? k.data.bilder[0]}
                         alt={altFor(k)}
                         style={k.data.bildfokus ? `object-position: ${k.data.bildfokus}` : undefined}
                         widths={[360, 540, 720]}
