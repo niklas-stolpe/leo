@@ -28,7 +28,7 @@ export const GALLERIBILDER = [
   },
   {
     id: 'lila-handtag',
-    titel: { sv: 'Lila handtag', en: 'Purple handle' },
+    titel: { sv: 'Purple Heart', en: 'Purple Heart' },
     passning: 'cover',
     src: lilaHandtag,
     alt: {
