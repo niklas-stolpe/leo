@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import vaggMedKappar from '../assets/galleri/vagg-med-kappar.jpg';
 import kappstall from '../assets/galleri/kappstall.jpg';
+import lilaHandtag from '../assets/galleri/lila-handtag.jpg';
 
 /** Bilder i Galleriet utan käppnummer (F-71, F-77): var och en har egen sida under /galleri/<id>/. */
 export const GALLERIBILDER = [
@@ -23,6 +24,16 @@ export const GALLERIBILDER = [
     alt: {
       sv: 'Ett ställ i trä med sex käppar i olika träslag mot en svart tygbakgrund.',
       en: 'A wooden stand holding six canes in different woods against a black cloth backdrop.',
+    },
+  },
+  {
+    id: 'lila-handtag',
+    titel: { sv: 'Lila handtag', en: 'Purple handle' },
+    passning: 'cover',
+    src: lilaHandtag,
+    alt: {
+      sv: 'Närbild på ett lila handtag med ljusa ringar och ett litet rött hjärta, över ett brunt skaft mot en mörk tygbakgrund.',
+      en: 'Close-up of a purple handle with pale rings and a small red heart, above a brown shaft against a dark cloth backdrop.',
     },
   },
 ];
