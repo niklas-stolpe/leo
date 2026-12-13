@@ -24,4 +24,4 @@ Halsbandet är älghorn, amboyna, mässing och ebenholts.
 
 Käppen är en mindre storlek passande dam.
 
-Pris: 5700 Sek
+<p class="pris">Pris: 5700 Sek</p>

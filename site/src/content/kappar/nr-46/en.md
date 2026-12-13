@@ -13,4 +13,4 @@ This cane has handle and shaft in figured mahogany. There are a great many subsp
 
 Collar in masur birch and buffalo horn.
 
-Price: 6,500 SEK
+<p class="pris">Price: 6,500 SEK</p>

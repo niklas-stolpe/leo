@@ -19,4 +19,4 @@ The collar is in Amboyna, ebony and moose antler.
 
 Size: Medium/Large
 
-Price: 3,200 SEK
+<p class="pris">Price: 3,200 SEK</p>

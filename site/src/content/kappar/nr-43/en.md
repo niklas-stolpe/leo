@@ -19,4 +19,4 @@ Collar in ebony, aluminium and mosaic pin.
 
 Size: small/medium
 
-Price: 4,800 SEK
+<p class="pris">Price: 4,800 SEK</p>

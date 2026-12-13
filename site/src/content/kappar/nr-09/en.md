@@ -17,4 +17,4 @@ Collar in Red Mallee, camel bone and vulcano.
 
 The size is medium to large.
 
-Price: 6,700 SEK
+<p class="pris">Price: 6,700 SEK</p>

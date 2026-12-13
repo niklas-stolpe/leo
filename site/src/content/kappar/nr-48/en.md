@@ -17,4 +17,4 @@ The shaft is in Macassar ebony (Diospyros celebica), a species from the ebony fa
 
 The collar is in Red Mallee and aluminium.
 
-Price: 8,800 SEK
+<p class="pris">Price: 8,800 SEK</p>

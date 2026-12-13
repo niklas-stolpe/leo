@@ -26,4 +26,4 @@ Halsbandet är i Lignum Vitae, ebenholtz och mässing.
 
 Storlek: Medium/Large
 
-Pris: 8900 Sek
+<p class="pris">Pris: 8900 Sek</p>

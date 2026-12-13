@@ -14,6 +14,7 @@ Kraven skrivs så att Leo förstår dem: vad besökaren ska se, göra eller kän
 
 | Datum | Ändring |
 |---|---|
+| 2026-12-13 | #145 (Leo via mejl): priset på alla käppars egna sidor skrivs dubbelt så stort (F-89). |
 | 2026-11-24 | #138: Leo fick inga mejl 22/11 kl 21:10 och framåt. Inkorgen slutade bevaka ärendet 7 dagar efter att det stängts (15/11), fast Leo mejlade vidare i samma tråd – svaren skrevs men skickades aldrig. Krav F-86 (räkna från senaste aktiviteten). |
 | 2026-12-02 | #145 (Leo via mejl): rubriken "Käppmakaren på SVT" och länk till SVT:s inslag under bilderna på Om Leo (F-87). |
 | 2026-12-08 | #145 (Leo via mejl): bilderna på nr 51 och nr 52 ligger högre i rutan på startsidan så att hela handtaget syns – en justering, inget nytt krav. |
@@ -239,6 +240,7 @@ Kraven skrivs så att Leo förstår dem: vad besökaren ska se, göra eller kän
 |---|---|
 | A-01 | Claude GitHub App kan läsa bilder som Leo bifogar i issues och spara dem i repot. Verifieras i första "Ny käpp"-issuet. |
 | A-02 | Cloudflares gratisnivå för Workers räcker (100 000 anrop/dag). |
+| F-89 | Priset i käpptexten på en käpps egen sida står i dubbelt så stor stil som texten runt omkring. | Raden "Pris: …" (engelska "Price: …") är dubbelt så stor på alla käppar som har ett pris, svenska och engelska; ingen horisontell scroll vid 360 px. | v1 | Klar | claude | Leo via mejl (#145) 2026-12-13 |
 
 ## Öppna frågor
 

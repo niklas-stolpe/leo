@@ -22,4 +22,4 @@ Halsbandet är i en kombination av älghorn och Red Mallee.
 
 Storlek: Large
 
-Pris: 8900 Sek
+<p class="pris">Pris: 8900 Sek</p>

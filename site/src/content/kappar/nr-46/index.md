@@ -18,4 +18,4 @@ Denna käpp har handtag och skaft i figurativ Mahogny. Det finns en stor mängd 
 
 Halsband i Masurbjörk och buffelhorn.
 
-Pris: 6500 Sek
+<p class="pris">Pris: 6500 Sek</p>

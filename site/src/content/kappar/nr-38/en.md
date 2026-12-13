@@ -19,4 +19,4 @@ The collar is in Purple Heart, ebony and brass.
 
 Size: Ladies' model, small/medium
 
-Price: 3,800 SEK
+<p class="pris">Price: 3,800 SEK</p>

@@ -26,4 +26,4 @@ Halsband i Amboyna, kamelben och vulcano.
 
 Storlek: Dammodell Small/Medium
 
-Pris: 4800 Sek
+<p class="pris">Pris: 4800 Sek</p>

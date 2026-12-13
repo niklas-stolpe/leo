@@ -24,4 +24,4 @@ Skaftet i Andaman Padouk (Pterocarpus dalbergiodes) växtplats Andamanöarna och
 
 Handtag i kamelben och mässing.
 
-Pris: 6700 Sek
+<p class="pris">Pris: 6700 Sek</p>

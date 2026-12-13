@@ -17,4 +17,4 @@ Collar in Amboyna, camel bone and vulcano.
 
 Size: Women's model, small/medium
 
-Price: 4,800 SEK
+<p class="pris">Price: 4,800 SEK</p>

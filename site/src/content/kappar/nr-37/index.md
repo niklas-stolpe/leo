@@ -25,4 +25,4 @@ Halsbandet är i Amboyna, ebenholtz och älghorn.
 
 Storlek: Medium/Large
 
-Pris: 3200 Sek
+<p class="pris">Pris: 3200 Sek</p>

@@ -17,4 +17,4 @@ Collar in Ebony, aluminium and mosaic pin.
 
 Size: Women's model
 
-Price: 4,000 SEK
+<p class="pris">Price: 4,000 SEK</p>

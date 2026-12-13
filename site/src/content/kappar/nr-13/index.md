@@ -27,4 +27,4 @@ Halsband och dekoration är i kamelben och mässing.
 
 Käppen är en dammodell.
 
-Pris: 3200 Sek
+<p class="pris">Pris: 3200 Sek</p>

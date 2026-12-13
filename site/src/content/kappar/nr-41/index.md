@@ -21,4 +21,4 @@ Halsbandet är Mammut molar och kamelben.
 
 Storlek: Medium
 
-Pris: 8500 Sek
+<p class="pris">Pris: 8500 Sek</p>

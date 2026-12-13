@@ -17,4 +17,4 @@ The collar is Lignum Vitae and moose antler.
 
 Size: Women's model, small/medium
 
-Price: 3,800 SEK
+<p class="pris">Price: 3,800 SEK</p>

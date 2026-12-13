@@ -17,4 +17,4 @@ Collar and decoration are in camel bone and brass.
 
 The cane is a women's model.
 
-Price: 3,200 SEK
+<p class="pris">Price: 3,200 SEK</p>

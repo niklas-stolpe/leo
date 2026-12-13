@@ -13,4 +13,4 @@ This cane has both handle and shaft in Batik mango (Mangifera indica), a rare an
 
 Collar in ebony and aluminium.
 
-Price: 5,500 SEK
+<p class="pris">Price: 5,500 SEK</p>

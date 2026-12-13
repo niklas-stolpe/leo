@@ -13,4 +13,4 @@ The collar is a combination of moose antler and Red Mallee.
 
 Size: Large
 
-Price: 8,900 SEK
+<p class="pris">Price: 8,900 SEK</p>

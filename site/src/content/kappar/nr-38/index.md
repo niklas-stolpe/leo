@@ -26,4 +26,4 @@ Halsbandet är i Purple Heart, ebenholtz och mässing.
 
 Storlek: Dammodell small/medium
 
-Pris: 3800 Sek
+<p class="pris">Pris: 3800 Sek</p>

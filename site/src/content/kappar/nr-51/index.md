@@ -27,4 +27,4 @@ Halsbandet är en kombination av Amboyna och mässing
 
 Storlek: Medium
 
-Pris: 4900 Sek
+<p class="pris">Pris: 4900 Sek</p>

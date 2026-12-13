@@ -26,4 +26,4 @@ Halsbandet är i Kamelben och aluminium.
 
 Storlek: Medium/Large
 
-Pris: 9900 Sek
+<p class="pris">Pris: 9900 Sek</p>

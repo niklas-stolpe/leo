@@ -24,4 +24,4 @@ Skaftet är i Maccassar Ebenholz (Diospyros celebica) som är en art från ebenh
 
 Halsbandet är i Red Mallee och aluminium.
 
-Pris: 8800 Sek
+<p class="pris">Pris: 8800 Sek</p>

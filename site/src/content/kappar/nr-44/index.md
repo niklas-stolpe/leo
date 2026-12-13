@@ -21,4 +21,4 @@ Halsbandet är i Red Mallee och buffelhorn.
 
 Storlek: small/medium
 
-Pris: 2800 Sek
+<p class="pris">Pris: 2800 Sek</p>

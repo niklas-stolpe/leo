@@ -19,4 +19,4 @@ Denna käpp har både handtag och skaft i Batic Mango (Mangifera indica) som är
 
 Halsband i Ebenholtz och aluminium.
 
-Pris: 5500 Sek
+<p class="pris">Pris: 5500 Sek</p>

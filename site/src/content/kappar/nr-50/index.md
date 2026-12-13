@@ -28,4 +28,4 @@ Skaftet är tillverkat i Andaman Padouk (Pterocarpus dalbergioides) växtplats A
 
 Storlek: Small/Medium
 
-Pris: 6800 Sek
+<p class="pris">Pris: 6800 Sek</p>

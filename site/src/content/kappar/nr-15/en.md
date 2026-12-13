@@ -17,4 +17,4 @@ Collar in Amboyna, moose antler, camel bone and vulcano.
 
 Size: Women's model, small/medium
 
-Price: 4,200 SEK
+<p class="pris">Price: 4,200 SEK</p>
