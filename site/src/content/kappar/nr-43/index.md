@@ -26,4 +26,4 @@ Halsband i Ebenholtz, aluminium och mosaic pin.
 
 Storlek: small/medium
 
-Pris: 4800 Sek
+<p class="pris">Pris: 4800 Sek</p>

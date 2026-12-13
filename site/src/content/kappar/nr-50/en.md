@@ -19,4 +19,4 @@ The shaft is made of Andaman Padouk (Pterocarpus dalbergioides), which grows on 
 
 Size: Small/Medium
 
-Price: 6,800 SEK
+<p class="pris">Price: 6,800 SEK</p>

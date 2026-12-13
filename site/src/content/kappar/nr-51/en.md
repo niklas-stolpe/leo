@@ -17,4 +17,4 @@ The collar is a combination of Amboyna and brass.
 
 Size: Medium
 
-Price: 4,900 SEK
+<p class="pris">Price: 4,900 SEK</p>

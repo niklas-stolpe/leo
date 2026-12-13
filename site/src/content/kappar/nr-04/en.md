@@ -17,4 +17,4 @@ The collar is moose antler, amboyna, brass and ebony.
 
 The cane is a smaller size, suitable for women.
 
-Price: 5,700 SEK
+<p class="pris">Price: 5,700 SEK</p>

@@ -13,4 +13,4 @@ The shaft is made of American walnut (Juglans nigra), which grows in the eastern
 
 Size: Medium
 
-Price: 4,200 SEK
+<p class="pris">Price: 4,200 SEK</p>

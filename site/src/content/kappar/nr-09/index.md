@@ -27,4 +27,4 @@ Halsband i Red Mallee, kamelben och vulcano.
 
 Storleken är medium till large.
 
-Pris: 6700 Sek
+<p class="pris">Pris: 6700 Sek</p>

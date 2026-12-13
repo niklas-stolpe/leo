@@ -30,4 +30,4 @@ Halsband är i Ebenholz och älghorn
 
 Storlek: Medium
 
-Pris: 5300 Sek
+<p class="pris">Pris: 5300 Sek</p>

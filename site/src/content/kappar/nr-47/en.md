@@ -17,4 +17,4 @@ The shaft is in Andaman Padauk (Pterocarpus dalbergioides), which grows in the A
 
 Handle in camel bone and brass.
 
-Price: 6,700 SEK
+<p class="pris">Price: 6,700 SEK</p>

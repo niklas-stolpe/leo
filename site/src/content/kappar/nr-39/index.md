@@ -26,4 +26,4 @@ Halsband: Mosaic pin och aluminium.
 
 Storlek: Medium/Large
 
-Pris: 4900 Sek
+<p class="pris">Pris: 4900 Sek</p>

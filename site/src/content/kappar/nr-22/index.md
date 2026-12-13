@@ -29,4 +29,4 @@ Halsbandet är i ebenholts och mässing.
 
 Käppen är medium/large.
 
-Pris: 7700 Sek
+<p class="pris">Pris: 7700 Sek</p>

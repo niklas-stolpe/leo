@@ -22,4 +22,4 @@ Skaftet är tillverkat i Amerikanskt Valnötsträ (Juglans nigra) som har sin v�
 
 Storlek: Medium
 
-Pris: 4200 Sek
+<p class="pris">Pris: 4200 Sek</p>

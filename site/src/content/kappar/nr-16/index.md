@@ -26,4 +26,4 @@ Halsband i Ebenholtz, aluminium och mosaik pin.
 
 Storlek: Dammodell
 
-Pris: 4000 Sek
+<p class="pris">Pris: 4000 Sek</p>

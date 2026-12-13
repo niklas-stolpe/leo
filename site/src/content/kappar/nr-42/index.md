@@ -26,4 +26,4 @@ Halsbandet är Ebenholtz och mässing.
 
 Storlek: Medium/Large
 
-Pris: 6800 Sek
+<p class="pris">Pris: 6800 Sek</p>

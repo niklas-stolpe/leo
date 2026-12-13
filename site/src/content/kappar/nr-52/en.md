@@ -19,4 +19,4 @@ The collar is in Ebony and elk antler.
 
 Size: Medium
 
-Price: 5,300 SEK
+<p class="pris">Price: 5,300 SEK</p>

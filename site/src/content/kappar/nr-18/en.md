@@ -17,4 +17,4 @@ The collar is in Lignum Vitae, ebony and brass.
 
 Size: Medium/Large
 
-Price: 8,900 SEK
+<p class="pris">Price: 8,900 SEK</p>

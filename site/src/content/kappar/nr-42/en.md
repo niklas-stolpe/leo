@@ -19,4 +19,4 @@ The collar is ebony and brass.
 
 Size: Medium/Large
 
-Price: 6,800 SEK
+<p class="pris">Price: 6,800 SEK</p>

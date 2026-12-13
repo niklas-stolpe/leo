@@ -15,4 +15,4 @@ The collar is mammoth molar and camel bone.
 
 Size: Medium
 
-Price: 8,500 SEK
+<p class="pris">Price: 8,500 SEK</p>

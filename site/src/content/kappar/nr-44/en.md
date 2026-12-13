@@ -15,4 +15,4 @@ The collar is in Red Mallee and buffalo horn.
 
 Size: small/medium
 
-Price: 2,800 SEK
+<p class="pris">Price: 2,800 SEK</p>

@@ -21,4 +21,4 @@ The collar is in ebony and brass.
 
 The cane is medium/large.
 
-Price: 7,700 SEK
+<p class="pris">Price: 7,700 SEK</p>

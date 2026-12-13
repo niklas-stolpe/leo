@@ -19,4 +19,4 @@ Collar: mosaic pin and aluminium.
 
 Size: Medium/Large
 
-Price: 4,900 SEK
+<p class="pris">Price: 4,900 SEK</p>

@@ -19,4 +19,4 @@ The collar is in camel bone and aluminium.
 
 Size: Medium/Large
 
-Price: 9,900 SEK
+<p class="pris">Price: 9,900 SEK</p>
