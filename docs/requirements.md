@@ -14,6 +14,7 @@ Kraven skrivs så att Leo förstår dem: vad besökaren ska se, göra eller kän
 
 | Datum | Ändring |
 |---|---|
+| 2026-12-16 | #145 (Leo via mejl): antalet på startsidan räknar bara käppar utanför Galleriet (30), och Galleriet visar inget antal (F-90). Käpp 42 markeras som såld (F-12). |
 | 2026-12-13 | #145 (Leo via mejl): priset på alla käppars egna sidor skrivs dubbelt så stort (F-89). |
 | 2026-11-24 | #138: Leo fick inga mejl 22/11 kl 21:10 och framåt. Inkorgen slutade bevaka ärendet 7 dagar efter att det stängts (15/11), fast Leo mejlade vidare i samma tråd – svaren skrevs men skickades aldrig. Krav F-86 (räkna från senaste aktiviteten). |
 | 2026-12-02 | #145 (Leo via mejl): rubriken "Käppmakaren på SVT" och länk till SVT:s inslag under bilderna på Om Leo (F-87). |
@@ -211,6 +212,7 @@ Kraven skrivs så att Leo förstår dem: vad besökaren ska se, göra eller kän
 | F-87 | Under bilderna på "Om Leo" står rubriken "Käppmakaren på SVT" (engelska: "The cane maker on SVT") och under den en länk till SVT:s inslag om Leo. | Rubriken och länken syns under bilderna på `/om/` och `/en/om/`; länken går till svt.se-sidan om Leo; ingen horisontell scroll vid 360 px. | v1 | Klar | claude | Leo via mejl (#145) 2026-12-02 |
 | F-88 | Bilden på en käpps startsida kan vara en annan än den första på käppens egen sida. | Käpp 52 visar närbilden på startsidan, medan käppens egen sida har bilden med skaftet först och närbilden som nummer två; svenska och engelska. | v1 | Klar | claude | Leo via mejl (#145) 2026-12-09 |
 | F-89 | Priset i käpptexten på en käpps egen sida står i dubbelt så stor stil som texten runt omkring. | Raden "Pris: …" (engelska "Price: …") är dubbelt så stor på alla käppar som har ett pris, svenska och engelska; ingen horisontell scroll vid 360 px. | v1 | Klar | claude | Leo via mejl (#145) 2026-12-13 |
+| F-90 | Antalet över samlingen på startsidan räknar bara käpparna utanför Galleriet (nu "30 käppar"), och Galleriet visar inget antal – varken käppar eller bilder. | Startsidan visar "30 käppar" (engelska "30 canes"); länken till Galleriet har ingen siffra; ingen horisontell scroll vid 360 px. | v1 | Klar | claude | Leo via mejl (#145) 2026-12-16 |
 | F-72 | Tiden när Claudes gräns släpper läses ur felet. | Testet: "resets 9pm (UTC)" och andra former ger rätt tid. | v1 | Klar | claude | Admin (chatt) 2026-11-07 |
 | F-73 | När gränsen har släppt försöker processen igen själv. | Testet: en planerad tid som har passerat ger ett nytt försök, en som inte har passerat ger inget. | v1 | Klar | claude | Admin (chatt) 2026-11-07 |
 | F-74 | Beskedet om gränsen säger vilken tid det nya försöket görs. | Testet: beskedet säger klockslaget i svensk tid. | v1 | Klar | claude | Admin (chatt) 2026-11-07 |

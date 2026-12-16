@@ -1,6 +1,7 @@
 ---
 nummer: 42
 grupp: herr
+status: såld
 bilder:
   - ./bild.jpg
   - ./bild-staende.jpg
