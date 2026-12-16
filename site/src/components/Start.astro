@@ -61,10 +61,10 @@ const delningsbild = await getImage({ src: leoVaggen, width: 1200, format: 'jpg'
 
     <section id="samlingen" class="samlingen" aria-labelledby="samlingen-rubrik">
       <header class="samling-huvud">
-        <p class="versaler overrad">{t.kapparAntal(kappar.length)}</p>
+        <p class="versaler overrad">{t.kapparAntal(kappar.filter((k) => k.data.grupp !== 'galleri').length)}</p>
         <h2 id="samlingen-rubrik">{t.samlingen}</h2>
         <nav class="grupplankar" aria-label={t.grupperISamlingen}>
-          {grupper.map((g) => <a href={`#${g.id}`}>{t.grupper[g.id]} <span>{g.kappar.length + (g.id === 'galleri' ? GALLERIBILDER.length : 0)}</span></a>)}
+          {grupper.map((g) => <a href={`#${g.id}`}>{t.grupper[g.id]}{g.id !== 'galleri' && <span>{g.kappar.length}</span>}</a>)}
         </nav>
       </header>
       {
